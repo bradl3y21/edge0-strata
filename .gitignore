@@ -1,0 +1,7 @@
+﻿# macOS
+.DS_Store
+
+# The engine in edge0-infer/ has its own .gitignore for its build output.
+
+# Publishing: local source snapshot and model backups\nedge0-strata/third_party/llama-source.tar.gz
+edge0-strata/edge0/models.bak-*/
